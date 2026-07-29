@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026暑假AI应用开发培训</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- 粒子背景 -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <i class="fas fa-brain"></i>
+            <span>AI Camp 2026</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home" class="active">首页</a>
+            <a href="#about">关于培训</a>
+            <a href="#curriculum">课程体系</a>
+            <a href="#schedule">日程安排</a>
+            <a href="#instructors">讲师团队</a>
+            <a href="#register">立即报名</a>
+        </div>
+        <div class="nav-toggle" id="navToggle">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-rocket"></i>
+                <span>2026 暑假 · 限量招生</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">AI 应用开发</span>
+                <span class="title-line accent">暑期精英训练营</span>
+            </h1>
+            <p class="hero-subtitle">
+                从零到一，掌握前沿AI技术，构建属于你的智能应用
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="8">0</span>
+                    <span class="stat-unit">周</span>
+                    <span class="stat-label">沉浸式学习</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="20">0</span>
+                    <span class="stat-unit">+</span>
+                    <span class="stat-label">实战项目</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-unit">+</span>
+                    <span class="stat-label">课时讲解</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-unit">%</span>
+                    <span class="stat-label">就业助力</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#register" class="btn btn-primary">
+                    <i class="fas fa-pen-to-square"></i> 立即报名
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <i class="fas fa-play-circle"></i> 了解详情
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="ai-orb">
+                <div class="orb-ring ring-1"></div>
+                <div class="orb-ring ring-2"></div>
+                <div class="orb-ring ring-3"></div>
+                <div class="orb-core">
+                    <i class="fas fa-microchip"></i>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下滚动</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- 关于培训 -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ABOUT</span>
+                <h2 class="section-title">关于培训</h2>
+                <p class="section-desc">全方位AI技能培养，助你成为AI时代的创造者</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-up">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>系统化课程</h3>
+                    <p>从Python基础到大模型微调，从Prompt Engineering到AI Agent开发，循序渐进的课程体系让你稳步成长</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="animation-delay: 0.1s">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>项目驱动</h3>
+                    <p>每个模块都配有真实项目，从智能聊天机器人到AI绘画应用，在实践中掌握核心技术</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="animation-delay: 0.2s">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>小班教学</h3>
+                    <p>每班不超过30人，资深讲师1对1指导，确保每位学员都能获得充分的关注和辅导</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="animation-delay: 0.3s">
+                    <div class="card-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>权威认证</h3>
+                    <p>完成培训并通过考核，获得行业认可的AI应用开发工程师证书，助力职业发展</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="animation-delay: 0.4s">
+                    <div class="card-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>就业推荐</h3>
+                    <p>与100+知名企业合作，优秀学员可获得内推机会，从培训到就业一站式服务</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" style="animation-delay: 0.5s">
+                    <div class="card-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>终身社群</h3>
+                    <p>加入AI开发者精英社群，持续获取行业前沿资讯、技术分享和职业机会</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程体系 -->
+    <section id="curriculum" class="section curriculum">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CURRICULUM</span>
+                <h2 class="section-title">课程体系</h2>
+                <p class="section-desc">八大模块，从入门到精通，打造完整AI技能树</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <div class="timeline-week">第1周</div>
+                        <h3>Python & AI 基础</h3>
+                        <p>Python高级特性、数据结构与算法、AI开发环境搭建、Jupyter Notebook高效使用</p>
+                        <div class="timeline-tags">
+                            <span>Python</span><span>NumPy</span><span>Pandas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <div class="timeline-week">第2周</div>
+                        <h3>机器学习核心</h3>
+                        <p>监督学习与非监督学习、模型评估与调优、Scikit-learn实战、特征工程</p>
+                        <div class="timeline-tags">
+                            <span>Scikit-learn</span><span>特征工程</span><span>模型调优</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <div class="timeline-week">第3周</div>
+                        <h3>深度学习进阶</h3>
+                        <p>神经网络原理、PyTorch框架、CNN/RNN/Transformer架构、模型训练与部署</p>
+                        <div class="timeline-tags">
+                            <span>PyTorch</span><span>CNN</span><span>Transformer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <div class="timeline-week">第4周</div>
+                        <h3>大语言模型</h3>
+                        <p>GPT架构解析、Prompt Engineering、RAG检索增强生成、LangChain框架</p>
+                        <div class="timeline-tags">
+                            <span>LLM</span><span>Prompt</span><span>RAG</span><span>LangChain</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">5</div>
+                    <div class="timeline-content">
+                        <div class="timeline-week">第5周</div>
+                        <h3>AI Agent 开发</h3>
+                        <p>智能体设计模式、工具调用与规划、多Agent协作、AutoGen与CrewAI实战</p>
+                        <div class="timeline-tags">
+                            <span>AI Agent</span><span>AutoGen</span><span>CrewAI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">6</div>
+                    <div class="timeline-content">
+                        <div class="timeline-week">第6周</div>
+                        <h3>AI 多模态应用</h3>
+                        <p>计算机视觉、AI绘画与视频生成、语音识别与合成、多模态大模型应用</p>
+                        <div class="timeline-tags">
+                            <span>Stable Diffusion</span><span>Whisper</span><span>GPT-4V</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">7</div>
+                    <div class="timeline-content">
+                        <div class="timeline-week">第7周</div>
+                        <h3>AI 产品化与部署</h3>
+                        <p>FastAPI后端开发、Gradio/Streamlit界面、Docker容器化、云平台部署</p>
+                        <div class="timeline-tags">
+                            <span>FastAPI</span><span>Docker</span><span>云部署</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">8</div>
+                    <div class="timeline-content">
+                        <div class="timeline-week">第8周</div>
+                        <h3>毕业项目 & 路演</h3>
+                        <p>团队协作开发完整AI产品、项目路演与评审、职业规划与面试辅导</p>
+                        <div class="timeline-tags">
+                            <span>团队项目</span><span>路演</span><span>职业辅导</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 日程安排 -->
+    <section id="schedule" class="section schedule">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">SCHEDULE</span>
+                <h2 class="section-title">日程安排</h2>
+                <p class="section-desc">高效的时间规划，让每一天都充实而有收获</p>
+            </div>
+            <div class="schedule-grid">
+                <div class="schedule-card morning">
+                    <div class="schedule-time">
+                        <i class="fas fa-sun"></i>
+                        <span>上午 9:00 - 12:00</span>
+                    </div>
+                    <h3>理论讲解</h3>
+                    <p>核心概念深度讲解、技术原理剖析、行业案例分享、互动问答讨论</p>
+                </div>
+                <div class="schedule-card afternoon">
+                    <div class="schedule-time">
+                        <i class="fas fa-cloud-sun"></i>
+                        <span>下午 14:00 - 17:00</span>
+                    </div>
+                    <h3>实战编码</h3>
+                    <p>动手编程实践、项目开发演练、代码Review、讲师1对1辅导</p>
+                </div>
+                <div class="schedule-card evening">
+                    <div class="schedule-time">
+                        <i class="fas fa-moon"></i>
+                        <span>晚上 19:00 - 21:00</span>
+                    </div>
+                    <h3>自习与拓展</h3>
+                    <p>自主项目开发、技术沙龙分享、行业大咖讲座、学习社群交流</p>
+                </div>
+            </div>
+            <div class="schedule-info">
+                <div class="info-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div>
+                        <strong>培训时间</strong>
+                        <span>2026年7月6日 - 8月28日</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>培训地点</strong>
+                        <span>线上直播 + 线下实训（北京/上海/深圳）</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-laptop-code"></i>
+                    <div>
+                        <strong>设备要求</strong>
+                        <span>自带笔记本电脑（8GB+ RAM，推荐16GB）</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 讲师团队 -->
+    <section id="instructors" class="section instructors">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">INSTRUCTORS</span>
+                <h2 class="section-title">讲师团队</h2>
+                <p class="section-desc">来自顶尖科技公司的AI专家，为你保驾护航</p>
+            </div>
+            <div class="instructor-grid">
+                <div class="instructor-card">
+                    <div class="instructor-avatar">
+                        <div class="avatar-placeholder" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>张明远</h3>
+                    <span class="instructor-title">AI架构师</span>
+                    <p>前Google Brain研究员，10年AI研发经验，主导多个亿级用户AI产品</p>
+                    <div class="instructor-tags">
+                        <span>深度学习</span><span>LLM</span>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-avatar">
+                        <div class="avatar-placeholder" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>李思涵</h3>
+                    <span class="instructor-title">高级算法工程师</span>
+                    <p>前字节跳动AI Lab负责人，NLP领域专家，发表顶会论文20余篇</p>
+                    <div class="instructor-tags">
+                        <span>NLP</span><span>RAG</span>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-avatar">
+                        <div class="avatar-placeholder" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>王浩然</h3>
+                    <span class="instructor-title">AI产品总监</span>
+                    <p>连续创业者，AI产品化专家，成功孵化3个AI独角兽项目</p>
+                    <div class="instructor-tags">
+                        <span>AI Agent</span><span>产品化</span>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-avatar">
+                        <div class="avatar-placeholder" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>陈雨桐</h3>
+                    <span class="instructor-title">计算机视觉专家</span>
+                    <p>前商汤科技首席科学家，CVPR最佳论文获得者，多模态AI先驱</p>
+                    <div class="instructor-tags">
+                        <span>CV</span><span>多模态</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 报名区域 -->
+    <section id="register" class="section register">
+        <div class="container">
+            <div class="register-wrapper">
+                <div class="register-info">
+                    <span class="section-tag">REGISTER</span>
+                    <h2>立即报名</h2>
+                    <p>名额有限，先到先得！早鸟优惠截止至2026年5月31日</p>
+                    <div class="pricing">
+                        <div class="price-card early">
+                            <div class="price-badge">早鸟价</div>
+                            <div class="price-amount">
+                                <span class="currency">¥</span>
+                                <span class="amount">9,800</span>
+                            </div>
+                            <div class="price-original">原价 ¥14,800</div>
+                            <ul class="price-features">
+                                <li><i class="fas fa-check"></i> 8周完整课程</li>
+                                <li><i class="fas fa-check"></i> 20+实战项目</li>
+                                <li><i class="fas fa-check"></i> 1对1导师辅导</li>
+                                <li><i class="fas fa-check"></i> 权威认证证书</li>
+                                <li><i class="fas fa-check"></i> 就业推荐服务</li>
+                                <li><i class="fas fa-check"></i> 终身学习社群</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="register-form-wrapper">
+                    <form class="register-form" id="registerForm">
+                        <div class="form-group">
+                            <label for="name"><i class="fas fa-user"></i> 姓名</label>
+                            <input type="text" id="name" placeholder="请输入您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone"><i class="fas fa-phone"></i> 手机号</label>
+                            <input type="tel" id="phone" placeholder="请输入您的手机号" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> 邮箱</label>
+                            <input type="email" id="email" placeholder="请输入您的邮箱" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="background"><i class="fas fa-code"></i> 编程基础</label>
+                            <select id="background" required>
+                                <option value="">请选择您的编程水平</option>
+                                <option value="beginner">零基础/初学者</option>
+                                <option value="intermediate">有一定编程经验</option>
+                                <option value="advanced">资深开发者</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="goal"><i class="fas fa-bullseye"></i> 学习目标</label>
+                            <textarea id="goal" rows="3" placeholder="请简述您希望从培训中获得什么"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> 提交报名
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Camp 2026</span>
+                    </div>
+                    <p>让每个人都能成为AI时代的创造者</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-bilibili"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <a href="#about">关于培训</a>
+                    <a href="#curriculum">课程体系</a>
+                    <a href="#schedule">日程安排</a>
+                    <a href="#instructors">讲师团队</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p><i class="fas fa-envelope"></i> contact@aicamp2026.com</p>
+                    <p><i class="fas fa-phone"></i> 400-888-2026</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 北京市海淀区中关村科技园</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AI Camp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 回到顶部 -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
